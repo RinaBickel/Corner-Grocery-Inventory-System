@@ -18,3 +18,7 @@ Modular program structure
 
 # Maintainability
 The program is structured into clear functions with meaningful names and comments to improve readability and future modifications.
+
+## Academic Background
+
+Completed as part of CS 210: Programming Languages at Southern New Hampshire University (SNHU).
